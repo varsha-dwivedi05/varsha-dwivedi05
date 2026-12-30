@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Varsha Dwivedi — Aspiring AI Engineer" src="./assets/header-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg" />
+  <img alt="Varsha Dwivedi — Aspiring AI Engineer" src="./header-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -26,9 +26,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-flow-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/system-flow-light.svg" />
-  <img alt="How I engineer AI systems: Input, Guardrails, Agents and Tools, Evals and Tests, Shipped App" src="./assets/system-flow-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./system-flow-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./system-flow-light.svg" />
+  <img alt="How I engineer AI systems: Input, Guardrails, Agents and Tools, Evals and Tests, Shipped App" src="./system-flow-dark.svg" width="100%" />
 </picture>
 
 ---
@@ -43,9 +43,9 @@
       <br /><br />
       Runs parallel <b>Security, Performance, Quality &amp; Logic</b> reviewers backed by a <b>Critic verifier</b> to catch real bugs in code and GitHub PR diffs.
       <ul>
-        <li>AST static checks, secret redaction &amp; prompt-injection defense</li>
-        <li>Live SSE streaming with FastAPI + Next.js 14</li>
-        <li>Docker Compose, GitHub Actions CI &amp; architecture docs</li>
+        <li>AST checks, secret redaction &amp; injection defense</li>
+        <li>Live SSE streaming (FastAPI + Next.js 14)</li>
+        <li>Docker Compose, GitHub Actions CI &amp; arch docs</li>
       </ul>
       <a href="https://codeforge-beige-xi.vercel.app"><b>Live App</b></a> · <a href="https://github.com/varsha-dwivedi05/Codeforge"><b>Repository</b></a>
       <br />
@@ -57,9 +57,9 @@
       <br /><br />
       Chat or speak in <b>English or Hinglish</b> to order food with dietary, allergy, budget &amp; weather awareness — never ordering without explicit confirmation.
       <ul>
-        <li>Hard-blocks unsafe allergen dishes <b>in code</b>, not just prompts</li>
-        <li>Remote <b>MCP server</b> exposing 8 callable tools + group carts</li>
-        <li>Verified with <b>25/25 evals</b>, <b>7/7 trap tests</b> &amp; <b>10/10 unit tests</b></li>
+        <li>Hard-blocks unsafe allergens <b>in code</b>, not prompts</li>
+        <li>Remote <b>MCP server</b> (8 tools) + group carts</li>
+        <li><b>25/25 evals</b> · <b>7/7 trap tests</b> · <b>10/10 unit tests</b></li>
       </ul>
       <a href="https://twiggy-genie-rho-neon.vercel.app"><b>Live App</b></a> · <a href="https://github.com/varsha-dwivedi05/twiggy-genie"><b>Repository</b></a>
       <br />
@@ -89,7 +89,7 @@
 | **Infra & Quality** | Docker · GitHub Actions CI · Vercel · Render · AST Static Analysis |
 
 - **Currently building:** A **RAG system** focused on retrieval quality & evaluation *(coming soon)*
-- **Open to:** AI Engineering & Full-Stack AI internships, collaborations, and open-source contributions
+- **Open to:** Full-time **AI Engineer** & **Full-Stack AI** roles, collaborations, and open-source contributions
 
 ---
 

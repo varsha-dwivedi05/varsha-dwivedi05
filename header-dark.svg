@@ -1,65 +1,140 @@
-<svg width="1000" height="240" viewBox="0 0 1000 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Varsha Dwivedi — AI Engineer">
+<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Varsha Dwivedi — AI Engineer">
   <defs>
-    <linearGradient id="bg-dark" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#1E1B4B"/>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="52%" stop-color="#0D1326"/>
+      <stop offset="100%" stop-color="#17143A"/>
     </linearGradient>
-    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 110) rotate(90) scale(160 220)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+
+    <radialGradient id="glow-a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(804 110) rotate(90) scale(170 270)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 220) rotate(0) scale(260 120)">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.12"/>
+    <radialGradient id="glow-b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(882 72) scale(130 100)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accent-line" x1="64" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818CF8"/>
+    <radialGradient id="name-halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 108) scale(190 50)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#22D3EE" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.6"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="name-grad" x1="255" y1="0" x2="545" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE"/>
+      <stop offset="48%" stop-color="#818CF8"/>
       <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
-    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+
+    <linearGradient id="rule-fade" x1="68" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="top-sheen" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#818CF8" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="edge-grad" x1="650" y1="30" x2="940" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <pattern id="dots-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.16"/>
     </pattern>
+    <linearGradient id="dot-mask-grad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <mask id="dots-fade">
+      <rect width="1000" height="220" fill="url(#dot-mask-grad)"/>
+    </mask>
+
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect width="1000" height="240" rx="16" fill="url(#bg-dark)"/>
-  <rect width="1000" height="240" rx="16" fill="url(#grid-dark)"/>
-  <rect width="1000" height="240" rx="16" fill="url(#glow-indigo)"/>
-  <rect width="1000" height="240" rx="16" fill="url(#glow-cyan)"/>
-  <rect x="0.75" y="0.75" width="998.5" height="238.5" rx="15.25" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+  <!-- Background -->
+  <rect width="1000" height="220" rx="18" fill="url(#bg-dark)"/>
+  <rect width="1000" height="220" rx="18" fill="url(#dots-dark)" mask="url(#dots-fade)"/>
+  <rect width="1000" height="220" rx="18" fill="url(#glow-a)"/>
+  <rect width="1000" height="220" rx="18" fill="url(#glow-b)"/>
 
-  <!-- Subtle agent-graph motif on the right -->
-  <g stroke="#818CF8" stroke-opacity="0.32" stroke-width="1.5">
-    <line x1="720" y1="74" x2="800" y2="52"/>
-    <line x1="720" y1="74" x2="795" y2="120"/>
-    <line x1="720" y1="168" x2="795" y2="120"/>
-    <line x1="720" y1="168" x2="810" y2="188"/>
-    <line x1="800" y1="52" x2="885" y2="105"/>
-    <line x1="795" y1="120" x2="885" y2="105"/>
-    <line x1="795" y1="120" x2="890" y2="168"/>
-    <line x1="810" y1="188" x2="890" y2="168"/>
-    <line x1="885" y1="105" x2="942" y2="136"/>
-    <line x1="890" y1="168" x2="942" y2="136"/>
+  <!-- Luminous top border & frame -->
+  <rect x="60" y="0" width="880" height="1.5" fill="url(#top-sheen)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="218.5" rx="17.25" stroke="url(#border-grad)" stroke-width="1.5"/>
+
+  <!-- Minimal corner ticks -->
+  <g stroke="#64748B" stroke-opacity="0.5" stroke-width="1.3">
+    <path d="M 22 34 L 22 22 L 34 22"/>
+    <path d="M 978 34 L 978 22 L 966 22"/>
+    <path d="M 22 186 L 22 198 L 34 198"/>
+    <path d="M 978 186 L 978 198 L 966 198"/>
   </g>
+
+  <!-- Subtle breathing AI constellation -->
   <g>
-    <circle cx="720" cy="74" r="5" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/>
-    <circle cx="720" cy="168" r="5" fill="#0F172A" stroke="#818CF8" stroke-width="2"/>
-    <circle cx="800" cy="52" r="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="2"/>
-    <circle cx="795" cy="120" r="8" fill="#312E81" stroke="#A5B4FC" stroke-width="2"/>
-    <circle cx="810" cy="188" r="5" fill="#0F172A" stroke="#6366F1" stroke-width="2"/>
-    <circle cx="885" cy="105" r="7" fill="#1E1B4B" stroke="#22D3EE" stroke-width="2"/>
-    <circle cx="890" cy="168" r="6" fill="#0F172A" stroke="#A5B4FC" stroke-width="2"/>
-    <circle cx="942" cy="136" r="5" fill="#22D3EE" fill-opacity="0.9"/>
+    <circle cx="804" cy="110" r="96" stroke="#6366F1" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 6"/>
+    <circle cx="804" cy="110" r="64" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="804" cy="110" r="34" stroke="#A5B4FC" stroke-opacity="0.2" stroke-width="1"/>
+
+    <g stroke="url(#edge-grad)" stroke-width="1.4" fill="none">
+      <path d="M 698 72 Q 752 54 804 44"/>
+      <path d="M 698 72 L 804 110"/>
+      <path d="M 698 152 L 804 110"/>
+      <path d="M 698 152 Q 752 174 816 174"/>
+      <path d="M 804 44 L 882 76"/>
+      <path d="M 804 110 L 882 76"/>
+      <path d="M 804 110 L 890 148"/>
+      <path d="M 816 174 L 890 148"/>
+      <path d="M 882 76 L 938 110"/>
+      <path d="M 890 148 L 938 110"/>
+    </g>
+
+    <circle cx="698" cy="72" r="5" fill="#0B1120" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="698" cy="152" r="5" fill="#0B1120" stroke="#818CF8" stroke-width="2"/>
+    <circle cx="804" cy="44" r="5.5" fill="#1E1B4B" stroke="#A5B4FC" stroke-width="2"/>
+    <circle cx="816" cy="174" r="5" fill="#0B1120" stroke="#6366F1" stroke-width="2"/>
+    <circle cx="882" cy="76" r="6.5" fill="#111C35" stroke="#22D3EE" stroke-width="2" filter="url(#soft-glow)">
+      <animate attributeName="r" values="6;8;6" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="890" cy="148" r="5.5" fill="#111827" stroke="#A5B4FC" stroke-width="2"/>
+    <circle cx="938" cy="110" r="4.8" fill="#22D3EE" filter="url(#soft-glow)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Central glowing hub -->
+    <circle cx="804" cy="110" r="13" fill="#312E81" fill-opacity="0.7" stroke="#A5B4FC" stroke-width="2" filter="url(#soft-glow)">
+      <animate attributeName="r" values="12;15;12" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="804" cy="110" r="4.5" fill="#F8FAFC"/>
   </g>
 
-  <!-- Status pill -->
-  <rect x="64" y="48" width="236" height="26" rx="13" fill="#1E293B" stroke="#475569" stroke-opacity="0.7" stroke-width="1"/>
-  <circle cx="82" cy="61" r="4" fill="#34D399"/>
-  <text x="96" y="65" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">RELIABILITY-FIRST AI SYSTEMS</text>
+  <!-- Clean, zero-repetition identity centerpiece -->
+  <ellipse cx="360" cy="108" rx="190" ry="50" fill="url(#name-halo)"/>
+  <text x="68" y="114" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">
+    <tspan fill="#F8FAFC">Varsha </tspan><tspan fill="url(#name-grad)">Dwivedi</tspan>
+  </text>
 
-  <!-- Name & Subtitle -->
-  <text x="64" y="128" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">Varsha Dwivedi</text>
-  <rect x="64" y="146" width="152" height="3.5" rx="1.75" fill="url(#accent-line)"/>
-  <text x="64" y="178" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Aspiring AI Engineer · Multi-Agent Systems, MCP, Evals &amp; Guardrails</text>
-  <text x="64" y="204" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">@varsha-dwivedi05  ·  Python · TypeScript · Next.js · FastAPI</text>
+  <rect x="68" y="132" width="360" height="2.5" rx="1.25" fill="url(#rule-fade)"/>
+
+  <text x="68" y="164" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" letter-spacing="0.4">@varsha-dwivedi05  ·  AI Engineer in the making</text>
 </svg>
