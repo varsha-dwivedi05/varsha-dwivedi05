@@ -32,22 +32,22 @@
     <circle cx="628" cy="25" r="3.5" fill="#22D3EE">
       <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="640" y="29" fill="#67E8F9" opacity="0">01/05 · grounding raw input &amp; context
+    <text x="640" y="29" fill="#67E8F9" opacity="0">01/05 · framing problems &amp; context
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.14;0.16;1" dur="10s" repeatCount="indefinite"/>
     </text>
-    <text x="640" y="29" fill="#FCD34D" opacity="0">02/05 · enforcing guardrails in code
+    <text x="640" y="29" fill="#FCD34D" opacity="0">02/05 · enforcing safety in code
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.15;0.17;0.31;0.33;1" dur="10s" repeatCount="indefinite"/>
     </text>
-    <text x="640" y="29" fill="#C7D2FE" opacity="0">03/05 · orchestrating agents &amp; MCP
+    <text x="640" y="29" fill="#C7D2FE" opacity="0">03/05 · orchestrating models &amp; tools
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.49;0.51;1" dur="10s" repeatCount="indefinite"/>
     </text>
-    <text x="640" y="29" fill="#6EE7B7" opacity="0">04/05 · stress-testing with evals
+    <text x="640" y="29" fill="#6EE7B7" opacity="0">04/05 · measuring quality with evals
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.52;0.65;0.67;1" dur="10s" repeatCount="indefinite"/>
     </text>
-    <text x="640" y="29" fill="#DDD6FE" opacity="0">05/05 · shipping live &amp; observable
+    <text x="640" y="29" fill="#DDD6FE" opacity="0">05/05 · shipping &amp; observing live
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.66;0.68;0.80;0.82;1" dur="10s" repeatCount="indefinite"/>
     </text>
-    <text x="640" y="29" fill="#CBD5E1" opacity="0">loop  · turning failures into rules
+    <text x="640" y="29" fill="#CBD5E1" opacity="0">loop  · feeding failures back in
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.81;0.83;0.98;1" dur="10s" repeatCount="indefinite"/>
     </text>
   </g>
@@ -84,9 +84,9 @@
       <animate attributeName="stroke-width" values="2;2;1.2;1.2" keyTimes="0;0.14;0.18;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <rect x="28" y="50" width="166" height="4" rx="2" fill="#22D3EE"/>
-    <text x="44" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">01 · Input &amp; Context</text>
-    <text x="44" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">code diffs · PRs</text>
-    <text x="44" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">voice · English/Hinglish</text>
+    <text x="44" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">01 · Frame &amp; Ground</text>
+    <text x="44" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">define failure modes</text>
+    <text x="44" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">shape reliable context</text>
   </g>
 
   <!-- Node 2: Guardrails -->
@@ -97,8 +97,8 @@
     </rect>
     <rect x="222" y="50" width="166" height="4" rx="2" fill="#F59E0B"/>
     <text x="238" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">02 · Guardrails</text>
-    <text x="238" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">secret redaction</text>
-    <text x="238" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">injection · hard blocks</text>
+    <text x="238" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">validate in &amp; out</text>
+    <text x="238" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">enforce rules in code</text>
   </g>
 
   <!-- Node 3: Agents & Tools -->
@@ -108,9 +108,9 @@
       <animate attributeName="stroke-width" values="1.3;1.3;2.2;2.2;1.3;1.3" keyTimes="0;0.31;0.35;0.49;0.53;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <rect x="416" y="50" width="168" height="4" rx="2" fill="#818CF8"/>
-    <text x="432" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">03 · Agents &amp; Tools</text>
-    <text x="432" y="100" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">parallel reviewers</text>
-    <text x="432" y="116" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">Critic · MCP (8 tools)</text>
+    <text x="432" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">03 · Orchestrate</text>
+    <text x="432" y="100" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">structured tool calls</text>
+    <text x="432" y="116" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">verify before acting</text>
   </g>
 
   <!-- Node 4: Evals & Tests -->
@@ -120,9 +120,9 @@
       <animate attributeName="stroke-width" values="1.2;1.2;2;2;1.2;1.2" keyTimes="0;0.49;0.53;0.66;0.70;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <rect x="612" y="50" width="166" height="4" rx="2" fill="#34D399"/>
-    <text x="628" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">04 · Evals &amp; Tests</text>
-    <text x="628" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">trap benchmarks</text>
-    <text x="628" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">AST checks · CI gates</text>
+    <text x="628" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">04 · Evaluate</text>
+    <text x="628" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">test real edge cases</text>
+    <text x="628" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">measure, don't guess</text>
   </g>
 
   <!-- Node 5: Shipped App -->
@@ -132,12 +132,12 @@
       <animate attributeName="stroke-width" values="1.2;1.2;2;2;1.2;1.2" keyTimes="0;0.65;0.69;0.81;0.85;1" dur="10s" repeatCount="indefinite"/>
     </rect>
     <rect x="806" y="50" width="166" height="4" rx="2" fill="#A78BFA"/>
-    <text x="822" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">05 · Shipped App</text>
-    <text x="822" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">live SSE streaming</text>
-    <text x="822" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">Docker · Vercel · Render</text>
+    <text x="822" y="79" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">05 · Ship &amp; Observe</text>
+    <text x="822" y="100" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">deploy reliably</text>
+    <text x="822" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">monitor real behavior</text>
   </g>
 
   <!-- Masked feedback label -->
   <rect x="422" y="147" width="156" height="17" rx="4" fill="#0B1120"/>
-  <text x="500" y="159" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">iterate on failure cases</text>
+  <text x="500" y="159" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">learn from real failures</text>
 </svg>
