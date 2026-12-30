@@ -1,0 +1,65 @@
+<svg width="1000" height="240" viewBox="0 0 1000 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Varsha Dwivedi — AI Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1000" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="glow-indigo-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 110) rotate(90) scale(160 220)">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 220) rotate(0) scale(260 120)">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="64" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#64748B" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="240" rx="16" fill="url(#bg-light)"/>
+  <rect width="1000" height="240" rx="16" fill="url(#grid-light)"/>
+  <rect width="1000" height="240" rx="16" fill="url(#glow-indigo-l)"/>
+  <rect width="1000" height="240" rx="16" fill="url(#glow-cyan-l)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="238.5" rx="15.25" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Subtle agent-graph motif on the right -->
+  <g stroke="#4F46E5" stroke-opacity="0.28" stroke-width="1.5">
+    <line x1="720" y1="74" x2="800" y2="52"/>
+    <line x1="720" y1="74" x2="795" y2="120"/>
+    <line x1="720" y1="168" x2="795" y2="120"/>
+    <line x1="720" y1="168" x2="810" y2="188"/>
+    <line x1="800" y1="52" x2="885" y2="105"/>
+    <line x1="795" y1="120" x2="885" y2="105"/>
+    <line x1="795" y1="120" x2="890" y2="168"/>
+    <line x1="810" y1="188" x2="890" y2="168"/>
+    <line x1="885" y1="105" x2="942" y2="136"/>
+    <line x1="890" y1="168" x2="942" y2="136"/>
+  </g>
+  <g>
+    <circle cx="720" cy="74" r="5" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"/>
+    <circle cx="720" cy="168" r="5" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="800" cy="52" r="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="795" cy="120" r="8" fill="#E0E7FF" stroke="#4338CA" stroke-width="2"/>
+    <circle cx="810" cy="188" r="5" fill="#FFFFFF" stroke="#6366F1" stroke-width="2"/>
+    <circle cx="885" cy="105" r="7" fill="#ECFEFF" stroke="#0891B2" stroke-width="2"/>
+    <circle cx="890" cy="168" r="6" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="942" cy="136" r="5" fill="#0891B2"/>
+  </g>
+
+  <!-- Status pill -->
+  <rect x="64" y="48" width="236" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="82" cy="61" r="4" fill="#10B981"/>
+  <text x="96" y="65" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">RELIABILITY-FIRST AI SYSTEMS</text>
+
+  <!-- Name & Subtitle -->
+  <text x="64" y="128" fill="#0F172A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">Varsha Dwivedi</text>
+  <rect x="64" y="146" width="152" height="3.5" rx="1.75" fill="url(#accent-line-l)"/>
+  <text x="64" y="178" fill="#334155" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Aspiring AI Engineer · Multi-Agent Systems, MCP, Evals &amp; Guardrails</text>
+  <text x="64" y="204" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">@varsha-dwivedi05  ·  Python · TypeScript · Next.js · FastAPI</text>
+</svg>
